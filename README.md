@@ -6,7 +6,7 @@
 -  Passionate about Artificial Intelligence & Machine Learning
 -  Competitive Programmer & Problem Solver 
 -  Currently learning **Deep Learning - Computer Vision & Natural Language Processing**
--  Looking to collaborate on **AI/ML & Data Science Research Projects**
+-  Looking to collaborate on **AI & Machine learning Research Projects**
 
 📫 Reach me at: **mtahmid2310203@bscse.uiu.ac.bd**
 
