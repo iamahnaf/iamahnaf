@@ -8,7 +8,6 @@ I'm currently focusing on building my expertise as a **Machine Learning Engineer
 
 I'm currently expanding my knowledge in **Natural Language Processing (NLP)** and **Computer Vision**, while strengthening my foundations in Machine Learning, Deep Learning, and Data Science.
 
-I enjoy learning new technologies, experimenting with models, building practical projects, and exploring research ideas. Always curious, always learning, and looking forward to contributing to impactful AI research and building intelligent solutions.
 
 ---
 
