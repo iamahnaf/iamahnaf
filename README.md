@@ -17,6 +17,7 @@ I enjoy learning new technologies, experimenting with models, building practical
 - Machine Learning & Deep Learning
 - Natural Language Processing (NLP)
 - Computer Vision
+- Bioinformatics
 - Multimodal Learning
 - Explainable AI
 
