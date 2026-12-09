@@ -1,12 +1,30 @@
-<h1 align="center">Hi 👋, I'm Ahnaf Tahmid </h1>
+<h1 align="center">Hi 👋, I'm Ahnaf Tahmid</h1>
 
-##  About Me
+## About Me
 
--  Computer Science Student
--  Passionate about Artificial Intelligence & Machine Learning
--  Competitive Programmer & Problem Solver 
--  Currently learning **Deep Learning - Computer Vision & Natural Language Processing**
--  Looking to collaborate on **AI & Machine learning Research Projects**
+I'm an undergrad Computer Science student passionate about **Machine Learning**
+
+I'm currently focusing on building my expertise as a **Machine Learning Engineer** while exploring research opportunities in AI. My interests include developing intelligent systems, solving real-world problems through data-driven approaches, and exploring how AI can push the boundaries of technology.
+
+I'm currently expanding my knowledge in **Natural Language Processing (NLP)** and **Computer Vision**, while strengthening my foundations in Machine Learning, Deep Learning, and Data Science.
+
+I enjoy learning new technologies, experimenting with models, building practical projects, and exploring research ideas. Always curious, always learning, and looking forward to contributing to impactful AI research and building intelligent solutions.
+
+---
+
+## 🔭 Areas of Interest
+
+- Machine Learning & Deep Learning
+- Natural Language Processing (NLP)
+- Computer Vision
+- Multimodal Learning
+- Explainable AI
+
+---
+
+## 🤝 Collaboration
+
+Looking to collaborate on **AI & Machine Learning research projects**.
 
 📫 Reach me at: **mtahmid2310203@bscse.uiu.ac.bd**
 
@@ -31,57 +49,3 @@
 <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="iamahnaf" height="30" width="40" />
 </a>
 </p>
-
----
-
-### 🛠️ Technologies I Know
-
-<table>
-<tr>
-<th>Languages</th>
-<th>Web Development</th>
-<th>Databases</th>
-<th>AI / ML / Data Science</th>
-<th>Tools</th>
-</tr>
-<tr valign="top">
-<td align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="48" height="48" alt="c"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="cpp"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="java"/>
-<br/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="python"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" height="48" alt="javascript"/>
-</td>
-<td align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="48" height="48" alt="html5"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="48" height="48" alt="css3"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" height="48" alt="javascript"/>
-<br/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="48" height="48" alt="react"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="48" height="48" alt="nodejs"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="48" height="48" alt="express"/>
-<br/>
-<img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="48" height="48" alt="figma"/>
-</td>
-<td align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="48" height="48" alt="mongodb"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="mysql"/>
-</td>
-<td align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" height="48" alt="pandas"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="48" height="48" alt="numpy"/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="48" height="48" alt="scikit-learn"/>
-<br/>
-<img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="48" height="48" alt="tensorflow"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="matplotlib"/>
-<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="48" height="48" alt="seaborn"/>
-</td>
-<td align="center">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="48" height="48" alt="git"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="48" height="48" alt="linux"/>
-<br/>
-<img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="48" height="48" alt="arduino"/>
-</td>
-</tr>
-</table>
