@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm a undergrad Computer Science and Engineering student passionate about **Machine Learning**, **Artificial Intelligence**, and **Research**.
+I'm a undergrad Computer Science and Engineering student passionate about **Machine Learning**
 
 I'm currently focusing on building my expertise as a **Machine Learning Engineer** while exploring research opportunities in AI. My interests include developing intelligent systems, solving real-world problems through data-driven approaches, and exploring how AI can push the boundaries of technology.
 
