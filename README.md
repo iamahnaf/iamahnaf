@@ -2,24 +2,23 @@
 
 ## About Me
 
-I'm a final-year Computer Science and Engineering student passionate about **Machine Learning**, **Artificial Intelligence**, and **Research**.
+I'm a undergrad Computer Science and Engineering student passionate about **Machine Learning**, **Artificial Intelligence**, and **Research**.
 
 I'm currently focusing on building my expertise as a **Machine Learning Engineer** while exploring research opportunities in AI. My interests include developing intelligent systems, solving real-world problems through data-driven approaches, and exploring how AI can push the boundaries of technology.
 
 I'm currently expanding my knowledge in **Natural Language Processing (NLP)** and **Computer Vision**, while strengthening my foundations in Machine Learning, Deep Learning, and Data Science.
 
-I enjoy learning new technologies, experimenting with models, building practical projects, and exploring research ideas. Always curious, always learning, and looking forward to contributing to impactful AI research and building intelligent solutions.
 
 ---
 
 ## 🔭 Areas of Interest
 
 - Machine Learning & Deep Learning
-- Artificial Intelligence & Data Science
 - Natural Language Processing (NLP)
 - Computer Vision
+- Bioinformatics
 - Multimodal Learning
-- AI Research
+- Explainable AI
 
 ---
 
